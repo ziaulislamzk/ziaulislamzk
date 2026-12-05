@@ -36,6 +36,7 @@ I'm a BS Computer Science student at the **National University of Modern Languag
 ## 🤝 Connect
 
 - **LinkedIn:** [Zia Ul Islam Khan](https://www.linkedin.com/in/ziaulislamzk/)
+- **Instagram:** [@ziaulislamzk](https://www.instagram.com/ziaulislamzk/)
 - **GitHub:** [@ziaulislamzk](https://github.com/ziaulislamzk)
 
 ---
